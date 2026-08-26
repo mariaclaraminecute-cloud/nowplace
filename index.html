@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NowPlace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>NowPlace</h1>
+    <p>Mostre onde você está!</p>
+</header>
+
+<main>
+
+    <section id="homeScreen">
+
+        <button id="newNowBtn" class="primary-btn">
+        Criar meu Now
+        </button>
+
+        <div id="nearbySection" class="hidden">
+            <h2>Nows próximos</h2>
+            <div id="nowList"></div>
+        </div>
+
+        <div id="blockedMessage" class="message hidden">
+            <p>Você precisa publicar um Now nas últimas 24 horas para ver os Nows próximos.</p>
+        </div>
+
+    </section>
+
+
+  
+    <section id="cameraScreen" class="hidden">
+
+        <h2 id="cameraTitle">Tire uma foto do ambiente</h2>
+
+        <div class="camera-container">
+            <video id="camera" autoplay playsinline></video>
+            <canvas id="canvas" class="hidden"></canvas>
+        </div>
+
+        <button id="captureBtn" class="primary-btn">
+            Tirar foto
+        </button>
+
+    </section>
+
+
+    <section id="previewScreen" class="hidden">
+
+        <h2>Seu Now</h2>
+
+        <div class="preview-container">
+
+            <img id="environmentPreview" class="preview-image" alt="Ambiente">
+
+            <img id="selfiePreview" class="preview-selfie" alt="Selfie">
+
+        </div>
+
+        <div class="location-box">
+        <span id="locationText">Obtendo localização...</span>
+        </div>
+
+        <button id="publishBtn" class="primary-btn">
+            Publicar Now
+        </button>
+
+        <button id="cancelBtn" class="secondary-btn">
+            Cancelar
+        </button>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
